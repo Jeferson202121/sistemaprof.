@@ -1,0 +1,7 @@
+{
+  "name": "Gestão BJJ 01",
+  "description": "Sistema boutique de gestão para academias de Jiu-Jitsu com foco em estética premium e inteligência operacional.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
